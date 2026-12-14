@@ -1,0 +1,7 @@
+site_name: Velto UK Seller Fees & HMRC MTD 2027 Docs
+site_description: Technical documentation of 2026-2027 UK marketplace fee schedules, Digital Services Tax, VAT-on-fees math, and HMRC Making Tax Digital thresholds by Velto Enterprises Ltd.
+site_url: https://velto-uk-seller-fees-docs.readthedocs.io/en/latest/
+theme:
+  name: readthedocs
+nav:
+  - Overview & UK Fee Reference: index.md
