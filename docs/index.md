@@ -1,0 +1,46 @@
+# Velto UK Seller Fees & HMRC MTD 2027 Technical Documentation
+
+Welcome to the open technical reference maintained by **[Velto Enterprises Ltd](https://veltoglobal.co.uk/)** (London, United Kingdom — Company No. `17249688`, UK VAT `GB 521 8479 81`). This guide documents the verified UK e-commerce fee formulas, Digital Services Tax surcharges, VAT-on-fees calculations, and HMRC Making Tax Digital (MTD) threshold logic powering the free zero-login calculator suite at **[veltoglobal.co.uk/tools/](https://veltoglobal.co.uk/tools/)**.
+
+---
+
+## 1. Why Standard Fee Calculators Misstate UK Seller Margins
+
+Generic US-centric calculators frequently miss four UK-specific charges that directly erode seller net profit:
+
+1. **UK Digital Services Tax (2% DST):** Amazon UK applies a 2% surcharge on top of referral and FBA fulfilment fees, pushing a nominal 15% referral fee to an effective **15.30%** before VAT.
+2. **UK Regulatory Operating Fees:** eBay UK charges **0.35%** on business seller totals, while Etsy UK levies a **0.48% Regulatory Operating Fee** on every order.
+3. **20% UK VAT on Marketplace Fees:** Non-VAT-registered UK sole traders pay 20% VAT on marketplace seller invoices as an unrecoverable cost, whereas VAT-registered limited companies reclaim input VAT on fees while remitting 1/6th of VAT-inclusive retail prices to HMRC.
+4. **Gross-Income Compliance Cliffs:** HMRC assesses both the **£90,000 VAT registration threshold** and the **Making Tax Digital (MTD) Income Tax thresholds (£50,000 / £30,000 / £20,000)** on **gross qualifying turnover before expenses and marketplace fees** — never net profit.
+
+---
+
+## 2. 2026–2027 UK Marketplace Fee Reference Matrix
+
+| Channel | Core UK Fee Formula | Interactive Calculator |
+|---|---|---|
+| **Amazon UK FBA** | Category referral % + FBA fulfilment + 2% UK DST + storage & VAT treatment | [Amazon UK FBA Profit Calculator](https://veltoglobal.co.uk/tools/amazon-uk-fba-profit-calculator/) |
+| **eBay UK vs Depop UK** | eBay Business (`12.8% + £0.30 + 0.35%`) vs eBay Private (`0%`) vs Depop (`2.9% + £0.30`) | [Depop vs eBay UK Fee Comparison Calculator](https://veltoglobal.co.uk/tools/depop-ebay-uk-fee-comparison-calculator/) |
+| **Etsy UK** | `6.5%` transaction + `4% + £0.20` Etsy Payments + `0.48%` Regulatory Fee + `$0.20` listing + optional Offsite Ads | [Etsy UK Fee Calculator](https://veltoglobal.co.uk/tools/etsy-uk-fee-calculator/) |
+| **Vinted Pro UK** | `0%` seller commission with UK Self Assessment, £1,000 allowance & MTD tracking | [Vinted Pro Tax & Profit Calculator UK](https://veltoglobal.co.uk/tools/vinted-pro-tax-profit-calculator-uk/) |
+| **TikTok Shop UK** | `9%` standard UK commission (`5%` electronics) or `1.8%` eligible introductory rate | [TikTok Shop UK Fee Calculator](https://veltoglobal.co.uk/tools/tiktok-shop-fee-calculator-uk/) |
+| **Whatnot UK** | `8%` live commission (`4%` coins/electronics) + `2.9% + £0.30` on total incl. shipping | [Whatnot Fee Calculator UK & US](https://veltoglobal.co.uk/tools/whatnot-fee-calculator-uk-us/) |
+| **Temu UK Local** | UK local fulfilment margin & returns buffer calculator | [Temu Seller Profit Calculator](https://veltoglobal.co.uk/tools/temu-seller-profit-calculator/) |
+| **China-to-UK Imports** | UK HS tariff duty + Postponed VAT Accounting (PVA) + £135 import rule | [UK Import Duty & VAT Calculator](https://veltoglobal.co.uk/tools/uk-import-duty-vat-china-to-uk-calculator/) |
+
+---
+
+## 3. HMRC Making Tax Digital (MTD) & Side-Hustle Thresholds
+
+- **6 April 2026:** Mandatory quarterly MTD digital updates for sole traders and landlords with **> £50,000** combined gross qualifying income.
+- **6 April 2027:** Mandatory expansion to **> £30,000** combined gross qualifying income — check your cohort instantly with the [UK MTD April 2027 Threshold Calculator](https://veltoglobal.co.uk/tools/uk-mtd-april-2027-threshold-calculator/) and read the full [MTD April 2027 £30,000 Guide](https://veltoglobal.co.uk/tools/making-tax-digital-april-2027-30000-guide/).
+- **6 April 2028:** Scheduled expansion to **> £20,000** gross qualifying income.
+- **Joint Property Landlords:** Rental income splits across co-owners determine individual MTD qualification — verify with the [MTD for Landlords Joint Property Calculator](https://veltoglobal.co.uk/tools/mtd-for-landlords-joint-property-calculator/).
+- **£1,000 Trading Allowance & DAC7:** UK marketplaces report seller totals to HMRC once a seller reaches **30+ annual sales or > €2,000** — verify tax filing obligations using the [HMRC £1,000 Side Hustle Allowance Calculator](https://veltoglobal.co.uk/tools/hmrc-side-hustle-1000-allowance-calculator/) and [HMRC DAC7 Reporting Guide](https://veltoglobal.co.uk/tools/hmrc-dac7-side-hustle-reporting-guide-uk/).
+- **£90,000 UK VAT Cliff:** Track rolling 12-month taxable turnover against the statutory threshold in the [UK VAT £90,000 Threshold Guide](https://veltoglobal.co.uk/tools/uk-vat-90000-threshold-guide-online-sellers/).
+
+---
+
+## 4. Methodology & Verification
+
+All fee formulas are verified directly against official HMRC guidance and UK marketplace seller fee schedules. See our complete calculation methodology at [https://veltoglobal.co.uk/tools/methodology/](https://veltoglobal.co.uk/tools/methodology/).
