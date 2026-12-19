@@ -43,3 +43,20 @@ Interactive zero-login calculators: **[Velto Tools (veltoglobal.co.uk/tools/)](h
 - **HMRC Digital Platform Reporting (DAC7):** [HMRC DAC7 Side Hustle Guide UK](https://veltoglobal.co.uk/tools/hmrc-dac7-side-hustle-reporting-guide-uk/)
 - **China-to-UK Customs Duty & PVA:** [China to UK Import Duty & EORI Guide](https://veltoglobal.co.uk/tools/china-to-uk-import-duty-postponed-vat-guide/) & [Import Duty Calculator UK](https://veltoglobal.co.uk/tools/uk-import-duty-vat-china-to-uk-calculator/)
 - **Full Formula Methodology:** [veltoglobal.co.uk/tools/methodology/](https://veltoglobal.co.uk/tools/methodology/)
+
+---
+
+## 4. Original 2027 8-Platform UK Fee & HMRC MTD Benchmark Study (Open CSV)
+
+Full 32-row worked benchmark across £15, £30, and £60 tiers (Non-VAT & UK VAT-registered): **[2027 UK Marketplace Seller Fees & HMRC MTD Cost Benchmark Study](https://veltoglobal.co.uk/tools/uk-marketplace-seller-fees-2027-benchmark-study/)** | **[Download Open CSV (CC BY 4.0)](https://veltoglobal.co.uk/tools/datasets/uk-marketplace-fees-2027-benchmark.csv)**.
+
+| UK Marketplace (2027) | £30 Effective Fee | £30 Net Profit (Non-VAT) | Net Profit at £30K MTD Limit (£15 AOV) | VAT Margin Drop (£90K Cliff) |
+| --- | --- | --- | --- | --- |
+| **Vinted Pro UK** | £0.00 (0.0%) | £17.60 (58.7%) | £17,200 | −9.8 pts |
+| **Depop UK** | £1.17 (3.9%) | £16.43 (54.8%) | £15,740 | −9.8 pts |
+| **Whatnot UK** | £4.40 (14.7%) | £13.20 (44.0%) | £12,340 | −7.3 pts |
+| **Temu Local UK** | £2.88 (9.6%) | £11.52 (38.4%) | £7,920 | −6.4 pts |
+| **TikTok Shop UK** | £3.24 (10.8%) | £11.16 (37.2%) | £7,560 | −6.2 pts |
+| **Etsy UK (No Offsite Ads)** | £4.38 (14.6%) | £10.02 (33.4%) | £5,980 | −5.6 pts |
+| **eBay UK Business** | £4.97 (16.6%) | £9.43 (31.4%) | £5,480 | −5.2 pts |
+| **Amazon UK FBA** | £8.93 (29.8%) | £8.82 (29.4%) | £5,160 | −4.9 pts |
