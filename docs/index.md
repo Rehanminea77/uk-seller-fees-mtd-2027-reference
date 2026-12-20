@@ -62,3 +62,29 @@ Full 32-row worked benchmark across £15, £30, and £60 price tiers (Non-VAT & 
 | **Etsy UK (No Offsite Ads)** | £4.38 (14.6%) | £10.02 (33.4%) | £5,980 | −5.6 pts |
 | **eBay UK Business** | £4.97 (16.6%) | £9.43 (31.4%) | £5,480 | −5.2 pts |
 | **Amazon UK FBA** | £8.93 (29.8%) | £8.82 (29.4%) | £5,160 | −4.9 pts |
+
+
+## Verified 2027 Companion Research Portals, Slide Decks & Reference Mirrors
+
+Open-access companion portals, vector benchmark decks, and HMRC Making Tax Digital April 2027 briefings maintained by Velto Global (Velto Enterprises Ltd, London, UK Co. 17249688):
+
+- [Speaker Deck — 2027 UK Marketplace Fees Benchmark Slide Deck](https://speakerdeck.com/veltoglobal/velto-uk-marketplace-fees-2027-benchmark)
+- [Hugging Face Space — Interactive 2027 UK Seller Fees Matrix](https://khalidkhn-uk-seller-fees-2027.static.hf.space/)
+- [Firebase Hosting — UK Seller Profit & HMRC MTD April 2027 Reference](https://velto-uk-seller-2027.web.app/)
+- [Cloudflare Pages — HMRC MTD April 2027 £30,000 Guide](https://velto-uk-mtd-2027-guide.pages.dev/)
+- [Cloudflare Workers — UK VAT £90,000 & China-to-UK PVA Guide](https://velto-uk-vat-pva-2027.khalidkhan543.workers.dev/)
+- [PythonAnywhere — UK Seller Unit-Economics Reference App](https://veltoglobaluk.pythonanywhere.com/)
+- [Stormkit — 2027 UK Reseller Margin, DAC7 & Import Duty Handbook](https://velto-uk-reseller-2027.stormkit.dev/)
+- [Framer — Velto Global 2027 UK Seller Hub](https://velto-uk-seller-hub.framer.website/)
+- [Tiiny.site — Amazon UK FBA vs Etsy UK 2027 Estimator](https://velto-uk-fba-etsy-estimator.tiiny.site/)
+- [Wix Editorial — 2027 UK Online Seller Margin Benchmarks](https://khalidkhn13.wixsite.com/velto-uk-seller-tool/post/2027-uk-online-seller-margin-benchmarks-amazon-fba-vs-etsy-ebay-tiktok-shop-and-vinted-pro)
+- [Tumblr — 2027 UK Online Seller Margin & HMRC MTD Briefing](https://www.tumblr.com/veltoglobaluk/836536487276347392/2027-uk-online-seller-margin-hmrc-making-tax)
+- [Mataroa Blog — UK VAT £90,000 vs HMRC MTD £30,000 Accounting Guide](https://veltoglobal.mataroa.blog/blog/uk-vat-90000-vs-hmrc-mtd-30000-gross-turnover-accounting-for-online-marketplace-sellers/)
+- [Notepin — HMRC MTD April 2027 Joint-Property & Online Sellers Brief](https://veltoglobaluk.notepin.co/)
+- [Graph.org — 2027 UK Reseller Margin Analysis](https://graph.org/2027-UK-Reseller-Margin-Analysis-Vinted-Pro-Depop-eBay-Business-and-Etsy-UK-12-20)
+- [Write.as — Minimalist 2027 UK Marketplace Fee Research Brief](https://write.as/byl9nda6r64vc.md)
+- [Padlet — 2027 UK Marketplace Fees & HMRC MTD Resource Board](https://padlet.com/khalidkhn13/velto-global-2027-uk-marketplace-fees-hmrc-mtd-resource-boar-s026ki8lbbb28pz4cxoi)
+- [Taplink — Velto Global UK Seller Tools Hub](https://veltoglobaluk.taplink.bio/)
+- [mmm.page — Velto Global Visual Resource Canvas](https://veltoglobaluk.mmm.page/)
+- [StackBlitz — Velto Global Publisher Profile](https://stackblitz.com/@veltoglobaluk)
+- [500px — Velto Global Brand Profile](https://500px.com/p/veltoglobaluk)
