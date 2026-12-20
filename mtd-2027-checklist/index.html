@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK Making Tax Digital (MTD) April 2027 £30,000 Threshold Checker &amp; Readiness Checklist</title>
+  <meta name="description" content="Free interactive HMRC Making Tax Digital for Income Tax (MTD ITSA) April 2027 £30,000 qualifying income checker, quarterly submission deadlines, and 8-point UK sole trader &amp; landlord readiness checklist by Velto Enterprises Ltd." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://uk-mtd-april-2027-checklist.vercel.app/" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --accent-soft: #f0fdfa;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    h1 { margin: 0 0 0.75rem; font-size: clamp(1.65rem, 3.2vw, 2.35rem); line-height: 1.2; }
+    header p { margin: 0; max-width: 720px; color: #cbd5e1; }
+    main { padding: 2rem 1.25rem 3.5rem; }
+    .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.4rem;
+      box-shadow: 0 1px 3px rgba(15,23,42,0.04);
+      margin-bottom: 1.4rem;
+    }
+    h2 { margin: 0 0 0.75rem; font-size: 1.25rem; color: var(--ink); }
+    h3 { margin: 0 0 0.45rem; font-size: 1rem; }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.35rem; }
+    input[type="number"] {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+      margin-bottom: 0.9rem;
+    }
+    .result-box {
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--line);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 500;
+    }
+    .result-box.warn { background: var(--amber-soft); color: var(--amber); border-color: #fde68a; }
+    .result-box.urgent { background: var(--red-soft); color: var(--red); border-color: #fecaca; }
+    .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.9rem; margin-bottom: 1.4rem; }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .kpi strong { display: block; font-size: 1.45rem; color: var(--accent-dark); }
+    .kpi span { font-size: 0.85rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+    th, td { text-align: left; padding: 0.72rem 0.65rem; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .check-item:last-child { border-bottom: 0; }
+    .check-item input { margin-top: 0.28rem; width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+    .progress-track { height: 10px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 0.6rem 0 1rem; }
+    .progress-fill { height: 100%; width: 0%; background: var(--accent); transition: width 0.2s ease; }
+    a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: #0f172a; }
+    ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.65rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    ul.links li {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      background: #fcfcfd;
+    }
+    ul.links li small { display: block; color: var(--muted); margin-top: 0.25rem; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.75rem 1.25rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="badge">HMRC MTD ITSA Open Reference · 2026–2028</div>
+      <h1>UK Making Tax Digital (MTD) April 2027 £30,000 Threshold &amp; Readiness Checklist</h1>
+      <p>Interactive UK sole trader, online marketplace seller, and landlord compliance guide built from the <a href="https://veltoglobal.co.uk/tools/" style="color:#99f6e4;">Velto Global UK Seller &amp; Tax Tools</a> open research hub. Check your combined gross qualifying income, review mandatory quarterly submission dates, and track your MTD readiness.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="kpi-row" aria-label="Key HMRC MTD milestones">
+      <div class="kpi">
+        <strong id="countdown-days">--</strong>
+        <span>Days until 6 April 2027 (£30k Phase 2)</span>
+      </div>
+      <div class="kpi">
+        <strong>£50,000</strong>
+        <span>Phase 1 live from 6 April 2026</span>
+      </div>
+      <div class="kpi">
+        <strong>£30,000</strong>
+        <span>Phase 2 mandatory 6 April 2027</span>
+      </div>
+      <div class="kpi">
+        <strong>£20,000</strong>
+        <span>Phase 3 scheduled 6 April 2028</span>
+      </div>
+    </section>
+
+    <section class="card" id="checker">
+      <h2>1. Quick Qualifying Income Checker (Gross Turnover, Not Profit)</h2>
+      <p>HMRC tests <strong>combined gross qualifying income before expenses</strong> from self-employment (eBay, Etsy, Amazon, Vinted Pro, TikTok Shop, freelance) plus UK/overseas property rental income on your relevant Self Assessment return (2025/26 tax return determines the April 2027 mandate).</p>
+      <div class="grid">
+        <div>
+          <label for="trade">Annual Gross Self-Employment / Marketplace Sales (£)</label>
+          <input id="trade" type="number" min="0" step="500" value="24000" />
+        </div>
+        <div>
+          <label for="prop">Annual Gross UK/Foreign Property Rental Income (£)</label>
+          <input id="prop" type="number" min="0" step="500" value="8500" />
+        </div>
+      </div>
+      <div id="result" class="result-box urgent" role="status" aria-live="polite">
+        Combined Qualifying Income: £32,500 — Phase 2 applies from 6 April 2027.
+      </div>
+      <p style="margin-top:0.9rem; font-size:0.92rem;">Need joint-ownership rental splits, VAT £90,000 crossover warnings, or pro-rata new-business rules? Run the full <a href="https://veltoglobal.co.uk/tools/uk-mtd-april-2027-threshold-calculator/">UK MTD April 2027 Threshold Calculator</a> or the <a href="https://veltoglobal.co.uk/tools/mtd-for-landlords-joint-property-calculator/">MTD for Landlords Joint Property Calculator</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Standard Tax-Year Quarterly Update Deadlines (2027/28)</h2>
+      <p>Once mandated into Making Tax Digital for Income Tax, digital records must be kept in HMRC-recognised software and cumulative quarterly summaries submitted within one month of each quarter end:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Quarter</th>
+              <th>Standard Tax Year Period</th>
+              <th>Calendar Quarter Election</th>
+              <th>HMRC Submission Deadline</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Q1</td>
+              <td>6 April 2027 – 5 July 2027</td>
+              <td>1 April 2027 – 30 June 2027</td>
+              <td><strong>7 August 2027</strong></td>
+            </tr>
+            <tr>
+              <td>Q2</td>
+              <td>6 July 2027 – 5 October 2027</td>
+              <td>1 July 2027 – 30 September 2027</td>
+              <td><strong>7 November 2027</strong></td>
+            </tr>
+            <tr>
+              <td>Q3</td>
+              <td>6 October 2027 – 5 January 2028</td>
+              <td>1 October 2027 – 31 December 2027</td>
+              <td><strong>7 February 2028</strong></td>
+            </tr>
+            <tr>
+              <td>Q4</td>
+              <td>6 January 2028 – 5 April 2028</td>
+              <td>1 January 2028 – 31 March 2028</td>
+              <td><strong>7 May 2028</strong></td>
+            </tr>
+            <tr>
+              <td>Final Declaration</td>
+              <td>Full 2027/28 Tax Year</td>
+              <td>Full 2027/28 Tax Year</td>
+              <td><strong>31 January 2029</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:0.85rem; font-size:0.92rem;">Full penalty-points breakdown and exemptions are documented in the <a href="https://veltoglobal.co.uk/tools/making-tax-digital-april-2027-30000-guide/">Making Tax Digital April 2027 £30,000 Complete Guide</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Interactive 8-Point UK Seller &amp; Landlord MTD Readiness Checklist</h2>
+      <div style="display:flex; justify-content:space-between; font-size:0.9rem; color:var(--muted);">
+        <span>Progress saved automatically in your browser</span>
+        <strong id="progress-label">0 / 8 complete (0%)</strong>
+      </div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <div id="checklist">
+        <label class="check-item"><input type="checkbox" data-key="c1" /><span><strong>Verify 2025/26 gross turnover</strong> across every sales channel (Amazon, eBay, Etsy, TikTok Shop, Vinted Pro) plus gross property rent before deducting fees or expenses.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c2" /><span><strong>Separate personal and business bank accounts</strong> so automated bank feeds classify marketplace payouts and supplier invoices cleanly without manual sorting.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c3" /><span><strong>Audit gross-vs-net payout recording:</strong> record gross buyer payments and marketplace seller fees separately (critical for both MTD accuracy and the £90,000 UK VAT threshold).</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c4" /><span><strong>Compare HMRC-recognised MTD software</strong> (FreeAgent, Xero, QuickBooks, Sage, or bridging tools) using the <a href="https://veltoglobal.co.uk/tools/best-mtd-compatible-software-uk-sole-traders/">Best MTD-Compatible Software UK comparison</a>.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c5" /><span><strong>Decide on Calendar Quarter Election</strong> (1 Apr / 1 Jul / 1 Oct / 1 Jan) if your bookkeeping software aligns with month-end statements.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c6" /><span><strong>Reconcile DAC7 digital platform reports</strong> against your books if you exceed 30 sales or €2,000 (~£1,700) on UK resale apps — see the <a href="https://veltoglobal.co.uk/tools/hmrc-dac7-side-hustle-reporting-guide-uk/">HMRC DAC7 Side Hustle Reporting Guide</a>.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c7" /><span><strong>Check rolling 12-month VAT exposure</strong> alongside MTD using the <a href="https://veltoglobal.co.uk/tools/uk-vat-90000-threshold-guide-online-sellers/">UK VAT £90,000 Threshold Guide for Online Sellers</a>.</span></label>
+        <label class="check-item"><input type="checkbox" data-key="c8" /><span><strong>Run a dry-run quarterly export</strong> before 6 April 2027 so digital links from marketplace settlement CSVs to your accounting ledger have zero broken formulas.</span></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Curated UK Seller Tax &amp; Marketplace Fee Calculators</h2>
+      <p>Published and maintained by <a href="https://veltoglobal.co.uk/">Velto Global (Velto Enterprises Ltd)</a>, a UK-registered e-commerce analytics company (Company No. 17249688):</p>
+      <ul class="links">
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/uk-marketplace-seller-fees-2027-benchmark-study/">UK Marketplace Seller Fees 2027 Benchmark Study</a>
+          <small>Side-by-side net margin &amp; fee rate analysis across Amazon UK, eBay UK, Etsy UK, TikTok Shop, Vinted Pro, Depop, Temu &amp; Whatnot (<a href="https://veltoglobal.co.uk/tools/datasets/uk-marketplace-fees-2027-benchmark.csv">Open CC BY 4.0 CSV</a>).</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/vinted-pro-tax-profit-calculator-uk/">Vinted Pro UK Tax &amp; Profit Calculator</a>
+          <small>Models UK commercial resale margins, £1,000 trading allowance, and HMRC reporting triggers.</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/hmrc-side-hustle-1000-allowance-calculator/">HMRC £1,000 Trading Allowance Calculator</a>
+          <small>Compares claiming the £1,000 flat allowance versus deducting actual allowable business expenses.</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/amazon-uk-fba-profit-calculator/">Amazon UK FBA Profit &amp; VAT Calculator</a>
+          <small>Full referral fee, FBA fulfilment tier, storage, and 20% UK VAT breakdown.</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/etsy-uk-fee-calculator/">Etsy UK Seller Fee &amp; Margin Calculator</a>
+          <small>Calculates listing, transaction, payment processing, offsite ads, and VAT on seller fees.</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/depop-ebay-uk-fee-comparison-calculator/">eBay UK vs Depop Fee Comparison Calculator</a>
+          <small>Compare private seller Buyer Protection vs business seller final value fees.</small>
+        </li>
+        <li>
+          <a href="https://veltoglobal.co.uk/tools/tiktok-shop-fee-calculator-uk/">TikTok Shop UK Commission &amp; Profit Calculator</a>
+          <small>Account for 9% standard UK commission, affiliate creator splits, and fulfilment costs.</small>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open-source static compliance checklist hosted on Vercel · Research &amp; calculator formulas maintained by <a href="https://veltoglobal.co.uk/">Velto Global</a> (<a href="https://veltoglobal.co.uk/tools/">All UK Seller Calculators</a>). Informational planning resource only — verify personal tax elections with a qualified UK accountant or official GOV.UK guidance.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const target = new Date('2027-04-06T00:00:00Z');
+      const now = new Date();
+      const diffDays = Math.max(0, Math.ceil((target - now) / 86400000));
+      document.getElementById('countdown-days').textContent = diffDays.toLocaleString('en-GB');
+
+      const tradeEl = document.getElementById('trade');
+      const propEl = document.getElementById('prop');
+      const resEl = document.getElementById('result');
+
+      function updateCalc() {
+        const total = Math.max(0, Number(tradeEl.value || 0)) + Math.max(0, Number(propEl.value || 0));
+        const fmt = '£' + total.toLocaleString('en-GB');
+        resEl.className = 'result-box';
+        if (total >= 50000) {
+          resEl.classList.add('urgent');
+          resEl.textContent = 'Combined Qualifying Income: ' + fmt + ' — Phase 1 (April 2026) already applies at £50,000+. Ensure digital quarterly filing is active immediately.';
+        } else if (total >= 30000) {
+          resEl.classList.add('urgent');
+          resEl.textContent = 'Combined Qualifying Income: ' + fmt + ' — Phase 2 (6 April 2027) applies (£30,000–£49,999 band). Start preparing MTD-compatible software now.';
+        } else if (total >= 20000) {
+          resEl.classList.add('warn');
+          resEl.textContent = 'Combined Qualifying Income: ' + fmt + ' — Exempt in April 2027, but scheduled for Phase 3 from 6 April 2028 (£20,000+ threshold).';
+        } else {
+          resEl.textContent = 'Combined Qualifying Income: ' + fmt + ' — Currently below the £20,000–£50,000 MTD ITSA mandate thresholds. Watch gross turnover growth carefully.';
+        }
+      }
+      tradeEl.addEventListener('input', updateCalc);
+      propEl.addEventListener('input', updateCalc);
+      updateCalc();
+
+      const boxes = Array.from(document.querySelectorAll('#checklist input[type="checkbox"]'));
+      const fill = document.getElementById('progress-fill');
+      const label = document.getElementById('progress-label');
+      function updateChecklist() {
+        const done = boxes.filter(b => b.checked).length;
+        const pct = Math.round((done / boxes.length) * 100);
+        fill.style.width = pct + '%';
+        label.textContent = done + ' / ' + boxes.length + ' complete (' + pct + '%)';
+      }
+      boxes.forEach(b => {
+        try { if (localStorage.getItem('mtd27_' + b.dataset.key) === '1') b.checked = true; } catch (e) {}
+        b.addEventListener('change', () => {
+          try { localStorage.setItem('mtd27_' + b.dataset.key, b.checked ? '1' : '0'); } catch (e) {}
+          updateChecklist();
+        });
+      });
+      updateChecklist();
+    })();
+  </script>
+</body>
+</html>
